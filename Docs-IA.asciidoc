@@ -1,4 +1,4 @@
-= Asciidoctor Docs Information Architecture
+= Docs Information Architecture
 
 This wikipage is connected to this issue: https://github.com/asciidoctor/asciidoctor.org/issues/366[366]
 
