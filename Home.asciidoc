@@ -1,12 +1,7 @@
 == Documentation IA
 
-.Asciidoctor Toolchain 
-So to get all the docs in some sort of flow that is actually based on a user's reality (and therefore useful to them), we need to do two things in tangent. 
-
-1. Make a list of all of the parts of the Asciidoctor toolchain.
-2. Make a list of the different types/stages of Asciidoctor users.
-
-Here's my first attempt at these two list:
+. Make a list of all of the parts of the Asciidoctor toolchain.
+. Make a list of the different types/stages of Asciidoctor users.
 
 === Asciidoctor Toolchain
 
@@ -66,6 +61,7 @@ Here's my first attempt at these two list:
 * Web Publishing
 ** Confluence
 ** Jekyll
+** Editions
 
 * Docker Container
 ** Asciidoctor
@@ -81,3 +77,55 @@ Here's my first attempt at these two list:
 ** html-pipeline (infrastructure for GitHub)
 ** RPM package spec
 ** webjars
+
+=== Asciidoctor Users
+
+.Group 1
+. Common Syntax
+. No Install
+. Local or Browser Editing
+. Browser Viewing
+.. HTML Converter
+
+.Group 2
+. Common Syntax
+. Install
+.. Windows
+.. Mac OS
+.. Linux
+... Package
+. Local or Browser Editing
+. Local or Browser Viewing
+. Converter
+
+.Group 3
+. Web publishing
+.. Group 1 or 2 Install and Usage
+. Push to web publishing platform
+... Confluence
+... Jekyll
+... etc...
+
+.Group 4
+. Build Docs with <build-tool-name>
+
+.Group 5
+. Convert to <name-of-alternative-converter>
+
+.Group 6
+. Customize stylesheet for <name-of-alternative-converter>
+
+.Group 7
+. Use the AST
+
+.Group 8
+. Write a book with Asciidoctor (advanced syntax)
+
+.Group 9
+. Add diagrams and equations to content (advanced syntax)
+
+.Group 10
+. Integrate Asciidoctor into your <continuous-integration/delivery-pipeline>
+
+
+
