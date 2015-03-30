@@ -1,9 +1,15 @@
-== Documentation IA
+= Asciidoctor Docs Information Architecture
+
+This wikipage is connected to this issue: https://github.com/asciidoctor/asciidoctor.org/issues/366[366]
 
 . Make a list of all of the parts of the Asciidoctor toolchain.
 . Make a list of the different types/stages of Asciidoctor users.
 
-=== Asciidoctor Toolchain
+*What parts of the toolchain are missing?*
+
+*Just a few types of users have been added. We need to flesh out the groups and add (or cut).*
+
+== Asciidoctor Toolchain
 
 * Core
 ** Syntax
@@ -28,6 +34,8 @@
 ** Latex
 ** Reveal
 ** DZSlides
+** XHTML
+** Manpages
 ** fopub (archived)
 ** Stylesheets
 *** Custom styles per converter
@@ -38,6 +46,7 @@
 ** Shaape
 ** BlockDiag, SeqDiag, ActDiag, NwDiag
 ** GraphViz DOT
+** Salt
 
 * Asciidoclet
 
@@ -67,6 +76,8 @@
 ** Asciidoctor
 ** AsciidoctorJ
 
+* Extensions Lab
+
 * Distributions
 ** RubyGems
 ** Debian
@@ -77,17 +88,20 @@
 ** html-pipeline (infrastructure for GitHub)
 ** RPM package spec
 ** webjars
+** Yard
+** Rdoc
+** Javadoc
 
-=== Asciidoctor Users
+== Asciidoctor Users
 
-.Group 1
+.Group 1 (Also applies to new users)
 . Common Syntax
 . No Install
 . Local or Browser Editing
 . Browser Viewing
 .. HTML Converter
 
-.Group 2
+.Group 2 (also applies to new users)
 . Common Syntax
 . Install
 .. Windows
@@ -125,7 +139,11 @@
 . Add diagrams and equations to content (advanced syntax)
 
 .Group 10
+. Developers writing with Asciidoctor (advanced syntax (source code highlight, UI macros))
+
+.Group 11
 . Integrate Asciidoctor into your <continuous-integration/delivery-pipeline>
+
 
 
 
