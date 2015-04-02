@@ -94,28 +94,43 @@ This wikipage is connected to this issue: https://github.com/asciidoctor/asciido
 
 == Asciidoctor Users
 
-.Group 1 (Also applies to new users)
-. Common Syntax
-. No Install
-. Local or Browser Editing
-. Browser Viewing
-.. HTML Converter
+.Group 1
+* Needs:
+** I want to try Asciidoctor. 
+** I do not have any prior exposure / experience with Asciidoctor.
+* Core Requirements:
+.. Common Syntax
+.. No installation / No prerequisites
+.. Local or Browser Editing
+.. Browser Viewing
+... HTML Converter
 
-.Group 2 (also applies to new users)
-. Common Syntax
-. Install
-.. Windows
-.. Mac OS
-.. Linux
-... Package
-. Local or Browser Editing
-. Local or Browser Viewing
-. Converter
+.Group 2
+* Needs:
+** I want to try Asciidoctor.
+** I want to learn the AsciiDoc syntax.
+** I want to install and run it on my computer.
+** I do not have any prior exposure / experience with Asciidoctor.
+* Core Requirements:
+.. Common Syntax
+.. Install
+... Windows
+... Mac OS
+... Linux
+.... Package
+.. Local or Browser Editing
+.. Local or Browser Viewing
+.. Converter
 
 .Group 3
-. Web publishing
+* Needs:
+** I want to use Asciidoctor to write my website's content (web publishing).
+* Core Requirements:
+.. Common syntax
 .. Group 1 or 2 Install and Usage
-. Push to web publishing platform
+.. Push to web publishing platform
+* Need Specific Requirements:
+.. Integrate with we publishing platform
 ... Confluence
 ... Jekyll
 ... etc...
@@ -125,6 +140,7 @@ This wikipage is connected to this issue: https://github.com/asciidoctor/asciido
 
 .Group 5
 . Convert to <name-of-alternative-converter>
+. I want to convert my AsciiDoc document to [pdf, EPUB, DocBook...]
 
 .Group 6
 . Customize stylesheet for <name-of-alternative-converter>
@@ -137,9 +153,33 @@ This wikipage is connected to this issue: https://github.com/asciidoctor/asciido
 
 .Group 9
 . Add diagrams and equations to content (advanced syntax)
+. I want to use advanced syntax/extensions (diagram, chart, emoji, equations/stem)
 
 .Group 10
 . Developers writing with Asciidoctor (advanced syntax (source code highlight, UI macros))
 
 .Group 11
 . Integrate Asciidoctor into your <continuous-integration/delivery-pipeline>
+. I want to integrate Asciidoctor in my toolchain (sbt, maven, gradle)
+
+.Group 12
+. I want to contribute to Asciidoctor
+
+.Group 13
+. I want to write extensions for Asciidoctor
+
+.Group 14
+. I want to integrate Asciidoctor in my [Java, Ruby, JavaScript, Groovy] project
+
+== Questions Asciidoctor users have.
+
+. I want to learn the AsciiDoc syntax
+. I want to remember the AsciiDoc syntax
+. I want to try Asciidoctor
+. I want to edit AsciiDoc like a pro
+. I want to convert my AsciiDoc document to [pdf, EPUB, DocBook...]
+. I want to use advanced syntax/extensions (diagram, chart, emoji, equations/stem)
+. I want to integrate Asciidoctor in my toolchain (sbt, maven, gradle)
+. I want to write extensions for Asciidoctor
+. I want to contribute to Asciidoctor
+. I want to integrate Asciidoctor in my [Java, Ruby, JavaScript, Groovy] project
