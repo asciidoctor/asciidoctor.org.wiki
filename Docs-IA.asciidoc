@@ -183,3 +183,11 @@ This wikipage is connected to this issue: https://github.com/asciidoctor/asciido
 . I want to write extensions for Asciidoctor
 . I want to contribute to Asciidoctor
 . I want to integrate Asciidoctor in my [Java, Ruby, JavaScript, Groovy] project
+
+== Concepts and Constraints
+
+Some documentation is only useful once, for instance installation guide, when you are done you don't need it anymore, but the common syntax is always useful.
+
+In the current page, the section "The Basics" is too "scary". 
+It's better to let the user try before telling him "Why" or "Who" or "How A differ from B". 
+Maybe it's my way of learning new technology but the first thing I want is to start using the technology, then enjoying it, then get stuck, then read the documentation.
