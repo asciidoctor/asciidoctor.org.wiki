@@ -27,18 +27,17 @@ This wikipage is connected to this issue: https://github.com/asciidoctor/asciido
 ** Atom
 
 * Converters
-** HTML
+** HTML5 / XHTML5
+*** Custom stylesheets
 ** PDF
 ** EPUB
 ** DocBook
 ** Latex
-** Reveal
+** Reveal.js
+** Deck.js
 ** DZSlides
-** XHTML
-** Manpages
+** Man pages
 ** fopub (archived)
-** Stylesheets
-*** Custom styles per converter
 
 * Diagrams and Equations
 ** PlantUML
@@ -64,12 +63,14 @@ This wikipage is connected to this issue: https://github.com/asciidoctor/asciido
 * Implementations
 ** Ruby (Core)
 ** Java
+*** Groovy DSL
 ** JavaScript
-** GroovyDSL
 
 * Web Publishing
 ** Confluence
 ** Jekyll
+** Middleman
+** Awestruct
 ** Editions
 
 * Docker Container
