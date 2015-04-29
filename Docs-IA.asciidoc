@@ -178,12 +178,13 @@ This wikipage is connected to this issue: https://github.com/asciidoctor/asciido
 . I want to remember the AsciiDoc syntax
 . I want to try Asciidoctor
 . I want to edit AsciiDoc like a pro
-. I want to convert my AsciiDoc document to [pdf, EPUB, DocBook...]
-. I want to use advanced syntax/extensions (diagram, chart, emoji, equations/stem)
-. I want to integrate Asciidoctor in my toolchain (sbt, maven, gradle)
+. I want to convert my AsciiDoc document to HTML, PDF, EPUB, DocBook, etc.
+. I want to use basic extensions (font-based icons, stem)
+. I want to use advanced syntax/extensions (diagram, chart, emoji)
+. I want to integrate Asciidoctor in my toolchain (sbt, Maven, Gradle)
 . I want to write extensions for Asciidoctor
 . I want to contribute to Asciidoctor
-. I want to integrate Asciidoctor in my [Java, Ruby, JavaScript, Groovy] project
+. I want to integrate Asciidoctor in my Java, Ruby, JavaScript or Groovy project
 
 == Concepts and Constraints
 
