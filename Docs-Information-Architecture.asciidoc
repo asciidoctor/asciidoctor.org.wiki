@@ -67,6 +67,8 @@ This wikipage is related to issue https://github.com/asciidoctor/asciidoctor.org
 ** JavaScript
 
 * Web Publishing
+** HubPress.io
+** GitBook.io (supports AsciiDoc)
 ** Confluence
 ** Jekyll
 ** Middleman
