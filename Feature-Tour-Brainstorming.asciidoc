@@ -53,5 +53,42 @@ Insert: Image of diagram output, Image of formula output, link to docs
 
 .Questions
 --
-What about Asciidoclet and inserts of AsciiDoc into thinks like JavaDoc?
+What about Asciidoclet and inserts of AsciiDoc into things like JavaDoc?
 --
+
+== Supercommunity
+
+Asciidoctor is built from real world situations that the community works in every day.
+We welcome anyone, from any field, of any experience level
+Issues drive innovation
+Have a problem, something no intuitive, found a bug, file an issue and we will address it, and don't worry we never close issues without a thoughtful solution or explanation
+* Hands on community
+* We'll never close your issues
+* Real world innovation/examples
+
+== An API that's got your cases covered
+
+Badass ways you can tap into Asciidoctor's yogi-like flexibility.
+Make friences and infuse your toolchain with Asciidoctor.
+
+== STEM
+
+Math is the language of the universe
+Because theorems should be pretty tool
+Unleash the theorems
+Standard dev is 0
+
+formats, outputs
+
+== Extensions Galore
+
+If you need it, we can do it.
+
+== Diagrams and Charts
+
+While we love words, sometimes a diagram says it best.
+
+Choose your format and bar and graph it out
+Chart me a course to success but make it grand.
+
+Insert: Image of each
