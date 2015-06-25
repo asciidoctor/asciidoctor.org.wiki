@@ -1,0 +1,57 @@
+== Minimal Syntax. Maximum Control.
+
+* minimum keystokes
+* raw reading
+* fast docs get you up to speed
+
+Insert: Syntax examples, link to AsciiDoc vs MarkDown, link to Quick Ref, link to Docs
+
+== Modern Output
+
+Alts: Gorgeous Output
+
+* So clean it sparkles.
+* So dazzling you'll think you've captured a star. 
+* A star is born each time you render with Asciidoctor.
+
+^^ _Yup, I'm in a slightly hyperbolic and cute mood this morning. -GF_
+
+Use the built in template or create your own custom look.
+
+=== HTML
+
+Modern. 
+Responsive. 
+A dash of sugar and a lot of spice.
+
+Insert: Images of HTML output in different context (phone, desktop), link to docs
+
+=== PDF
+
+This is not your classic (so-bored-we-died/so-bored-we-fell-asleep/only-a-whitepaper-junkie-could-love-it) PDF.
+Savvy/clean design. 
+Optimized images.
+Almost as much customization power as HTML.
+
+Insert: Image of PDF output, link to docs
+
+=== LaTeX
+
+For typesetting lovers, without the heavy typesetting lifting.
+
+Insert: Image of LaTeX output, link to docs
+
+=== EPUB
+
+Professional looking publications aren't just the realm of publishing houses now.
+
+Insert: Image of EPUB output, link to docs
+
+=== Diagrams and STEM
+
+Insert: Image of diagram output, Image of formula output, link to docs
+
+.Questions
+--
+What about Asciidoclet and inserts of AsciiDoc into thinks like JavaDoc?
+--
