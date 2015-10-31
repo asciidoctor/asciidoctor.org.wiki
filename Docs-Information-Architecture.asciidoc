@@ -56,7 +56,7 @@ This wikipage is related to issue https://github.com/asciidoctor/asciidoctor.org
 ** Grunt
 ** Leiningen
 ** Ant
-** sbt
+** sbt and https://github.com/sbt/sbt-site[sbt-site]
 ** Intellij
 ** Eclipse (in progress)
 
