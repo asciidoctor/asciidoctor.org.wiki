@@ -2,9 +2,9 @@ Asciidoctor FTW!
 
 Asciidoctor Questions:
 
-// To Center Images in AsciiDoctor it looks like this:
+To Center Images in AsciiDoctor it looks like this:
 image::thepicture.png[align="center"]
 
-// To Center the Video so it doesn't align left?  How do you do that?
-eo::thevideo.webm[width=640, start=60, end=140]
+To Center the Video so it doesn't align left?  How do you do that?
+video::thevideo.webm[width=640, start=60, end=140]
 
