@@ -10,3 +10,7 @@ To Center the Video so it doesn't align left?  How do you do that?
 
 video::thevideo.webm[width=640, start=60, end=140]
 
+
+** Remove all character formatting (kbd:[Ctrl+A], kbd:[Ctrl+B], kbd:[Ctrl+B], kbd:[Ctrl+I], kbd:[Ctrl+I], kbd:[Ctrl+U], kbd:[Ctrl+U])
+// pandoc just treats them as plain text as passes them through.
+
